@@ -1,0 +1,398 @@
+/*
+  SASS variables are information about icon's compiled state, stored under its original file name
+
+  .icon-home
+    width: $icon-home-width
+
+  The large array-like variables contain all information about a single icon
+  $icon-home: x y offset_x offset_y width height total_width total_height image_path
+
+  At the bottom of this section, we provide information about the spritesheet itself
+  $spritesheet: width height image $spritesheet-sprites
+  */
+/*
+  The provided mixins are intended to be used with the array-like variables
+
+  .icon-home
+    @include sprite-width($icon-home)
+
+  .icon-email
+    @include sprite($icon-email)
+
+  Example usage in HTML:
+    `display: block` sprite:
+    <div class="icon-home"></div>
+
+  To change `display` (e.g. `display: inline-block;`), we suggest using a common CSS class: */
+/*
+  The `sprites` mixin generates identical output to the CSS template
+    but can be overridden inside of SASS
+
+  @include sprites($spritesheet-sprites)
+  */
+.su-content {
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  padding-left: 202px;
+  /*background-color: #D0D8DF;*/
+  color: #173E61;
+    max-width: 1366px;
+    min-width: 320px;
+    margin: 0 auto;
+  padding-bottom: 20px; }
+
+.su-row {
+  box-sizing: border-box;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 1 auto;
+          flex: 0 1 auto;
+  margin-right: -.5rem;
+  margin-left: -.5rem; }
+
+.su-align-end {
+  -webkit-box-align: end;
+      -ms-flex-align: end;
+          align-items: flex-end; }
+
+.su-col-align-rigth {
+  text-align: right; }
+
+.su-col-xs-1,
+.su-col-xs-2,
+.su-col-xs-3,
+.su-col-xs-4,
+.su-col-xs-5,
+.su-col-xs-6,
+.su-col-xs-7,
+.su-col-xs-8,
+.su-col-xs-9,
+.su-col-xs-10,
+.su-col-xs-11,
+.su-col-xs-12 {
+  box-sizing: border-box;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 auto;
+          flex: 0 0 auto;
+  padding-right: .5rem;
+  padding-left: .5rem;
+  margin-bottom: 10px; }
+
+.su-col-xs-1 {
+  -ms-flex-preferred-size: 8.333%;
+  flex-basis: 8.333%;
+  max-width: 8.333%; }
+
+.su-col-xs-2 {
+  -ms-flex-preferred-size: 16.667%;
+  flex-basis: 16.667%;
+  max-width: 16.667%; }
+
+.su-col-xs-3 {
+  -ms-flex-preferred-size: 25%;
+  flex-basis: 25%;
+  max-width: 25%; }
+
+.su-col-xs-4 {
+  -ms-flex-preferred-size: 33.333%;
+  flex-basis: 33.333%;
+  max-width: 33.333%; }
+
+.su-col-xs-5 {
+  -ms-flex-preferred-size: 41.667%;
+  flex-basis: 41.667%;
+  max-width: 41.667%; }
+
+.su-col-xs-6 {
+  -ms-flex-preferred-size: 50%;
+  flex-basis: 50%;
+  max-width: 50%; }
+
+.su-col-xs-7 {
+  -ms-flex-preferred-size: 58.333%;
+  flex-basis: 58.333%;
+  max-width: 58.333%; }
+
+.su-col-xs-8 {
+  -ms-flex-preferred-size: 66.667%;
+  flex-basis: 66.667%;
+  max-width: 66.667%; }
+
+.su-col-xs-9 {
+  -ms-flex-preferred-size: 75%;
+  flex-basis: 75%;
+  max-width: 75%; }
+
+.su-col-xs-10 {
+  -ms-flex-preferred-size: 83.333%;
+  flex-basis: 83.333%;
+  max-width: 83.333%; }
+
+.su-col-xs-11 {
+  -ms-flex-preferred-size: 91.667%;
+  flex-basis: 91.667%;
+  max-width: 91.667%; }
+
+.su-col-xs-12 {
+  -ms-flex-preferred-size: 100%;
+  flex-basis: 100%;
+  max-width: 100%; }
+
+.su-col-xs-offset-1 {
+  margin-left: 8.333%; }
+
+.su-col-xs-offset-2 {
+  margin-left: 16.667%; }
+
+.su-col-xs-offset-3 {
+  margin-left: 25%; }
+
+.su-col-xs-offset-4 {
+  margin-left: 33.333%; }
+
+.su-col-xs-offset-5 {
+  margin-left: 41.667%; }
+
+.su-col-xs-offset-6 {
+  margin-left: 50%; }
+
+.su-col-xs-offset-7 {
+  margin-left: 58.333%; }
+
+.su-col-xs-offset-8 {
+  margin-left: 66.667%; }
+
+.su-col-xs-offset-9 {
+  margin-left: 75%; }
+
+.su-col-xs-offset-10 {
+  margin-left: 83.333%; }
+
+.su-col-xs-offset-11 {
+  margin-left: 91.667%; }
+
+.su-btn {
+  display: inline-block;
+  padding: 9px;
+  font-family: "Roboto", "Oswald", sans-serif;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+  font-size: 14px; }
+  .su-btn-primary {
+    color: #fff;
+   
+    background: #007cbd;
+    transition: .5s;
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#456480', endColorstr='#173e61', GradientType=0 ); }
+  .su-btn--lg {
+    font-size: 20px;
+    padding: 16px 15px; }
+  .su-btn--md {
+    max-width: 150px; }
+
+.su-btn:hover {
+  transform: scale(1.1);
+  cursor: pointer; }
+
+.su-btn-concluido {
+  background-color: #17615f;
+  font-size: 12px;
+  padding: 5px 15px;
+  box-sizing: border-box;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px; }
+
+.su-btn-matriculado {
+  background-color: #26669f;
+  font-size: 12px;
+  padding: 5px 15px;
+  box-sizing: border-box;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px; }
+
+.su-btn-pendiente {
+  background-color: #61173E;
+  font-size: 12px;
+  padding: 5px 15px;
+  box-sizing: border-box;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px; }
+
+.icn-test {
+  background-image: url(../../../production/img/sprite.png);
+  background-position: 0px 0px;
+  width: 256px;
+  height: 256px;
+  display: inline-block; }
+
+.icn-test1 {
+  background-image: url(../../../production/img/sprite.png);
+  background-position: -256px 0px;
+  width: 256px;
+  height: 256px;
+  display: inline-block; }
+
+.su-form-group {
+  margin-bottom: 15px; }
+
+.su-form-control {
+  width: 100%;
+  border-radius: 5px;
+  background-color: #fff;
+  padding: 7.5px;
+  font-size: 12px;
+  color: #173E61;
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  border: solid 1px #173E61;
+  box-sizing: border-box; }
+  .su-form-control--text {
+    padding: 9.5px 7.5px; }
+
+.su-table {
+  width: 90%;
+  background-color: #fff;
+  border: 1px solid #E8E8E8;
+  margin: 20px auto;
+  border-collapse: collapse; }
+
+.su-table__head {
+  padding: 18px 0;
+  background-color:#007CBD;
+  color: #fff; }
+
+.su-table__head > tr th {
+  padding: 11px 10px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-weight: normal;
+  border: 1px solid #173E61;
+  text-align: center; }
+
+.su-table__body > tr td {
+  padding: 7px 10px;
+  border: 1px solid #173E61;
+  font-size: 10px;
+  font-weight: normal;
+  text-align: center; }
+
+.destacado-nota {
+  font-size: 18px !important;
+  font-style: bold !important; }
+
+.destacado-border {
+    background-color: #E8E8E8 !important;
+    border-bottom-color: #E8E8E8 !important;
+    border-left-color: transparent !important;
+    border: 1px solid #E8E8E8 !important;
+    border-right-color: #173E61 !important;}
+
+.su-menu-principal {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 10px;
+  padding-top: 10%; }
+
+.su-title {
+  text-align: center;
+  padding-top: 20px; }
+
+.su-title h1, h2 {
+  margin: 0;
+  /* margin-bottom: 10px;  */}
+
+.su-title h1 {
+  font-size: 24px; }
+
+.su-title h2 {
+  font-size: 18px; }
+
+.su-wrapper {
+  max-width: 1366px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 25px; }
+
+.su-filtro {
+  border-radius: 10px;
+  border: solid 1px #173E61;
+  padding: 20px;
+  box-sizing: border-box;
+  width: 80%;
+  text-align: left;
+  margin: 0 auto; }
+
+.su-filtro label {
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 5px; }
+
+.su-seccion {
+  width: 80%;
+  margin: 0 auto;
+  padding: 15px;
+  background-color: #fff;
+  border-radius: 5px;
+  border: 1px solid #173E61;
+  box-sizing: border-box;
+  margin-bottom: 20px; }
+
+.su-seccion h2 {
+  font-size: 16px;
+  color: #173E61;
+  text-align: left; }
+
+.su-table-2 {
+  width: 100%;
+  background-color: #fff;
+  margin: 20px auto;
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  border-collapse: collapse; }
+  .su-table-2__head {
+    padding: 18px 0;
+    background-color: transparent;
+    color: #173E61;
+    font-size: 14px; }
+  .su-table-2__head > tr th {
+    padding: 11px 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: normal;
+    text-align: center; }
+  .su-table-2__body > tr td {
+    padding: 10px;
+    font-size: 12px;
+    font-weight: normal;
+    text-align: center; }
+  .su-table-2__body > tr td.left {
+    text-align: left; }
+
+.su-table-2 .su-table-2__body tr:nth-child(even) {
+  background-color: #fff; }
+
+.su-table-2 .su-table-2__body tr:nth-child(odd) {
+  background-color: #e7ebef; }
+
+.su-table-2 .su-table-2__body tr.destacado {
+  background-color: #26669f;
+  color: #fff;
+  font-style: bold; }
+
+.color-asignatura-tn{background-color: #B8DAF9;}
+.color-asignatura-te{background-color: #B3978D;}
+.color-asignatura-tt{background-color: #B8F9E5;}
+.color-asignatura-tp{background-color: #FFCB9B;}
+.color-asignatura-ti{background-color: #FFCB9B;}
+.color-asignatura-ta{background-color: #F1E7B2;}  
+.tabla-zebra{background-color: #e7ebef;}
