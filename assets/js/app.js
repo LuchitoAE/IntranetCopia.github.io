@@ -16,9 +16,9 @@
    --------------------------------------------------------------------- */
 const DATOS = {
     alumno: {
-        nombres: 'LUIS WALTER AQUINO ESPINOZA',
-        codigo: 'P00914K',
-        carrera: 'INGENIERÍA DE SISTEMAS Y COMPUTACIÓN',
+        nombres: 'YHOALIBETH LIZ CUBA CORONACIÓN',
+        codigo: 'R00093F',
+        carrera: 'ENFERMERÍA',
         modalidad: 'MRG: PRESENCIAL'
     },
     periodos: [
